@@ -1,0 +1,17 @@
+warning: unused field `edition` in `workspace.package`
+ --> Cargo.toml:9:1
+  |
+9 | edition = "2024"
+  | ^^^^^^^
+  |
+  = note: `cargo::unused_workspace_package_fields` is set to `warn` by default
+help: consider removing the field `workspace.package.edition`
+warning: unused field `license` in `workspace.package`
+  --> Cargo.toml:10:1
+   |
+10 | license = "MIT OR Apache-2.0"
+   | ^^^^^^^
+   |
+help: consider removing the field `workspace.package.license`
+warning: workspace (manifest) generated 2 warnings
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.00s

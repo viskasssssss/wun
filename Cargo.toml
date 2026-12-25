@@ -1,0 +1,12 @@
+[workspace]
+resolver = "3"
+members = [
+    "wun"
+]
+default-members = ["wun"]
+
+[workspace.package]
+edition = "2024"
+license = "MIT OR Apache-2.0"
+
+[workspace.dependencies]

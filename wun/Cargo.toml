@@ -1,0 +1,9 @@
+[package]
+name = "wun"
+version = "0.0.1"
+edition = "2024"
+description = "Placeholder for wun — a WebAssembly runtime and package manager"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+keywords = ["wasm", "webassembly", "runtime", "package-manager"]
+categories = ["command-line-utilities", "wasm"]
